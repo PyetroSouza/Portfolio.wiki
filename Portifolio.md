@@ -1,4 +1,10 @@
-# Termo de Abertura de Projeto
+
+
+
+
+# Portfólio Profissional Web
+
+## Termo de Abertura de Projeto
 
 ## Controle de Versões
 
@@ -20,72 +26,114 @@
       1.0  
       </td>
     </tr>
+    <tr>
+      <td>09/04/2026</td>
+      <td>Pyetro Ferreira</td>
+      <td>Preenchimento no documeto</td>
+      <td>
+      1.1
+      </td>
+    </tr>
   </tbody>
 </table>
 
 ---
 
 ## Objetivo
-Criar um currículo com habilidades, projetos criados, experiências profissionais, cursos extracurriculares, formação e contato para ser apresentado em entrevistas, processos seletivos para futuras empresas em forma de protifolio profissional no GitHub.
+Desenvolver um portfólio profissional com informações sobre habilidades, projetos, formação e contato, com o objetivo de apresentar o desenvolvedor em processos seletivos.
 
 ---
 
 ## Justificativa do Projeto
+A criação de um portfólio é importante para demonstrar na prática as habilidades de um desenvolvedor.
+
+Critérios de sucesso:
+- Portfólio publicado no GitHub Pages  
+- Estrutura completa conforme solicitado  
+- Código organizado e versionado  
+- Informações claras e bem apresentadas  
 
 ---
 
 ## Descrição do Projeto e principais requisitos 
+O projeto consiste no desenvolvimento de uma página web de portfólio.
+
+### Requisitos funcionais:
+- Exibir nome, descrição e área de atuação  
+- Mostrar habilidades técnicas  
+- Listar projetos desenvolvidos  
+- Informar formação e cursos  
+- Disponibilizar contato  
+
+### Requisitos técnicos:
+- HTML, CSS e JavaScript  
+- Versionamento com GitHub  
+- Deploy no GitHub Pages  
 
 ---
+## Equipe do Projeto
 
-## Gerente de Projeto
-Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
+**Gerente de Projeto**:
+Pyetro Ferreira de Souza (<a target="blank" href="https://github.com/PyetroSouza">PyetroSouza</a>)
 
----
-
-## Patrocinador
+**Patrocinador**:
 Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
 
 ---
 
 ## Premissas e Restrições 
 
----
+### Premissas:
+- Conta no GitHub ativa e repositório público disponível 
+- Uso de HTML, CSS e JS  
+
+### Restrições:
+- Prazo limitado  
+- Conhecimento técnico em desenvolvimento  
 
 ## Entregáveis
 
-| <center>Item</center> | <center>Componentes</center> | <center>Descrição</center> |
-| :--: | :--------- | :-------- |
-| Documentação |1. Documento de Arquitetura<br> 2. Documentos diversos |  1. Arquitetura que foi desenvolvido o software<br> 2. Documentos que auxiliarão no entendimento por parte do público externo no projeto |
+- Documento TAP (Wiki GitHub)  
+- Código do portfólio (HTML, CSS, JS)  
+- Issues e Milestones criadas  
+- Site publicado no GitHub Pages  
 
 ---
 
-## Escopo técnico
-* Desenvolvimento do portifólio utilizando linguagens *Html*, *CSS* e *JS*;
-* Criação da TAP;
-* Controle de versão: Git/GitHub;
-* Criação das Issues e Milestones.
+| Marco                         | Previsão     |
+|--------------------------------|--------------|
+| Criação do repositório         | 07/04/2026   |
+| Finalização da TAP             | 10/04/2026   |
+| Desenvolvimento do site        | 10/04/2026   |
+| Revisão final                  | 12/04/2026   |
+| Deploy no GitHub Pages         | 13/04/2026   |
+
 ---
 
 ## Stakeholders
-* Empresas;
+
+- Empresas recrutadoras
 
 ---
 
 ## Riscos
 ### Risco Técnico
-* Alguma tecnologia pode dar falhas no meio do processo.
-* Plano B: Tecnologia alternativa.
+Dificuldade com tecnologias  
+**Plano B:** Pesquisa e uso de exemplos  
 
 ### Risco de Prazo
-* Atrasos por causa de alguns obstáculos não esperados.
-* Plano B: Um prazo estendido em 20% do que for previsto.
+Atrasos por causa de alguns obstáculos não esperados.
+**Plano B:** Um prazo estendido em 20% do que for previsto.
 
 ---
 
 ## Fluxo de Caixa do Projeto
-* Horas do projeto: 40 horas.
-* Valor da hora:
+
+- Horas estimadas: 40 horas  
+- Valor médio hora (Programador Júnior): R$ 25,00  
+
+**Custo total estimado:**  
+R$ 1.000,00  
 
 
 
