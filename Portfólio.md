@@ -126,11 +126,11 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Riscos
 ### Risco Técnico
-Dificuldade com tecnologias  
+Dificuldade com tecnologias   
 **Plano B:** Pesquisa e uso de exemplos  
 
 ### Risco de Prazo
-Atrasos por causa de alguns obstáculos não esperados
+Atrasos por causa de alguns obstáculos não esperados   
 **Plano B:** Um prazo estendido em 20% do que for previsto.
 
 ---
