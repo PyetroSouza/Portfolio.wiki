@@ -110,7 +110,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 | Finalização da TAP             | 10/04/2026   |
 | Início das Issues e Milestones | 10/04/2026   |
 | Finalização Issues e Milestones| 11/04/2026   |
-| Desenvolvimento do site        | 10/04/2026   |
+| Desenvolvimento do site        | 11/04/2026   |
 | Revisão final                  | 12/04/2026   |
 | Deploy no GitHub Pages         | 13/04/2026   |
 
