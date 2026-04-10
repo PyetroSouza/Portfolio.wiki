@@ -81,7 +81,7 @@ O projeto consiste no desenvolvimento de uma página web de portfólio.
 Pyetro Ferreira de Souza
 
 **Patrocinador**:
-Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
+Yuri Silva da Komuta (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
 
 ---
 
@@ -119,7 +119,7 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 ## Stakeholders
 
 - Desenvolvedor: Pyetro Ferreira
-- Patrocinador: Yuri Komuta
+- Patrocinador: Yuri da Silva Komuta
 - Usuários Finais: Empresas recrutadoras
 
 ---
@@ -137,7 +137,7 @@ Atrasos por causa de alguns obstáculos não esperados
 
 ## Fluxo de Caixa do Projeto
 
-- Horas estimadas: 40 horas  
+- Horas estimadas: 20 horas  
 - Valor médio hora (Programador Júnior): R$ 25,00  
 
 **Custo total estimado:**  
