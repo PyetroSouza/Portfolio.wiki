@@ -49,7 +49,7 @@ Desenvolver um portfólio profissional com informações sobre habilidades, proj
 ---
 
 ## Justificativa do Projeto
-Um portfólio é importante para demonstrar na prática as habilidades de um desenvolvedor.
+Um portfólio é importante para demonstrar na prática as habilidades e apresentar projetos feitos, formação e contato de um desenvolvedor.
 
 Critérios de sucesso:
 - Portfólio publicado no GitHub Pages  
@@ -81,7 +81,7 @@ O projeto consiste no desenvolvimento de uma página web de portfólio.
 Pyetro Ferreira de Souza
 
 **Patrocinador**:
-Yuri Silva da Komuta (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
+Yuri da Silva Komuta (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
 
 ---
 
@@ -109,10 +109,10 @@ Yuri Silva da Komuta (<a target="blank" href="https://github.com/yurikomuta">Yur
 | Criação do repositório         | 07/04/2026   |
 | Finalização da TAP             | 10/04/2026   |
 | Início das Issues e Milestones | 10/04/2026   |
-| Finalização Issues e Milestones| 11/04/2026   |
+| Finalização Issues e Milestones| 10/04/2026   |
 | Desenvolvimento do site        | 11/04/2026   |
 | Revisão final                  | 12/04/2026   |
-| Deploy no GitHub Pages         | 13/04/2026   |
+| Deploy no GitHub Pages         | 12/04/2026   |
 
 ---
 
