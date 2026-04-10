@@ -118,9 +118,9 @@ Yuri da Silva Komuta (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Stakeholders
 
-- Desenvolvedor: Pyetro Ferreira
-- Patrocinador: Yuri da Silva Komuta
-- Usuários Finais: Empresas recrutadoras
+- Desenvolvedor: **Pyetro Ferreira**
+- Patrocinador: **Yuri da Silva Komuta**
+- Usuários Finais: **Empresas recrutadoras**
 
 ---
 
