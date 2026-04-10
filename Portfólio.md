@@ -30,6 +30,14 @@
       1.1
       </td>
     </tr>
+    <tr>
+      <td>09/04/2026</td>
+      <td>Pyetro Ferreira</td>
+      <td>Preenchimento completo do documento/docs</td>
+      <td>
+      1.2
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -41,7 +49,7 @@ Desenvolver um portfólio profissional com informações sobre habilidades, proj
 ---
 
 ## Justificativa do Projeto
-A criação de um portfólio é importante para demonstrar na prática as habilidades de um desenvolvedor.
+Um portfólio é importante para demonstrar na prática as habilidades de um desenvolvedor.
 
 Critérios de sucesso:
 - Portfólio publicado no GitHub Pages  
@@ -70,7 +78,7 @@ O projeto consiste no desenvolvimento de uma página web de portfólio.
 ## Equipe do Projeto
 
 **Gerente de Projeto**:
-Pyetro Ferreira de Souza (<a target="blank" href="https://github.com/PyetroSouza">PyetroSouza</a>)
+Pyetro Ferreira de Souza
 
 **Patrocinador**:
 Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yuri Komuta</a>)
@@ -96,10 +104,12 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ---
 
-| Marco                         | Previsão     |
+| Marcos                         | Previsão     |
 |--------------------------------|--------------|
 | Criação do repositório         | 07/04/2026   |
 | Finalização da TAP             | 10/04/2026   |
+| Início das Issues e Milestones | 10/04/2026   |
+| Finalização Issues e Milestones| 11/04/2026   |
 | Desenvolvimento do site        | 10/04/2026   |
 | Revisão final                  | 12/04/2026   |
 | Deploy no GitHub Pages         | 13/04/2026   |
@@ -108,7 +118,9 @@ Yuri Komuta da Silva (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Stakeholders
 
-- Empresas recrutadoras
+- Desenvolvedor: Pyetro Ferreira
+- Patrocinador: Yuri Komuta
+- Usuários Finais: Empresas recrutadoras
 
 ---
 
@@ -118,7 +130,7 @@ Dificuldade com tecnologias
 **Plano B:** Pesquisa e uso de exemplos  
 
 ### Risco de Prazo
-Atrasos por causa de alguns obstáculos não esperados.
+Atrasos por causa de alguns obstáculos não esperados
 **Plano B:** Um prazo estendido em 20% do que for previsto.
 
 ---
