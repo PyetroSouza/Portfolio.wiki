@@ -97,10 +97,12 @@ Yuri da Silva Komuta (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Entregáveis
 
-- Documento TAP (Wiki GitHub)  
-- Código do portfólio (HTML, CSS, JS)  
-- Issues e Milestones criadas  
-- Site publicado no GitHub Pages  
+- Código-fonte da API;
+- Documentação do projeto;
+- Coleção do PostMan;
+- Repositório no GitHub;
+- Estrutura MVC organizada.
+- Deploy;
 
 ---
 
@@ -126,12 +128,13 @@ Yuri da Silva Komuta (<a target="blank" href="https://github.com/yurikomuta">Yur
 
 ## Riscos
 ### Risco Técnico
-Dificuldade com tecnologias   
-**Plano B:** Pesquisa e uso de exemplos  
+- Dificuldade na implementação das rotas;
+- Problemas na estrutura MVC;
+- Falhas nas requisições HTTP.
 
 ### Risco de Prazo
-Atrasos por causa de alguns obstáculos não esperados   
-**Plano B:** Um prazo estendido em 20% do que for previsto.
+- Atraso na finalização das funcionalidades;
+- Pouco tempo para testes e correções.
 
 ---
 
